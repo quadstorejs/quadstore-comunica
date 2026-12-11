@@ -1,4 +1,6 @@
 
+set -e
+
 BASEDIR=$(dirname $(realpath "$0"))
 
 echo "building packages/immutable"

@@ -1,3 +1,4 @@
+set -e
 
 BASEDIR=$(dirname $(realpath "$0"))
 
