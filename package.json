@@ -11,8 +11,9 @@
     "packages/actor-rdf-resolve-quad-pattern-quadstore-source"
   ],
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "webpack-cli": "^7.3.3"
   },
   "private": true
 }
